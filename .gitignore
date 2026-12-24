@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Experiment artifacts
+models/*
+!models/.gitkeep
+results/*
+!results/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Environment and logs
+.env
+.env.*
+*.log
+
+# Raw and downloaded datasets
+dataset/raw/
+dataset/interim/
+
+# Processed datasets (review before committing)
+dataset/processed/
+
+# Dataset archives
+*.zip
+*.tar
+*.tar.gz
+
+# Model weights and checkpoints
+*.h5
+*.keras
+*.pth
+*.pt
+*.ckpt
