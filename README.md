@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DrishtiVaani
 
 DrishtiVaani is a deep-learning project for visual and auditory educational content.
@@ -52,3 +53,7 @@ jupyter notebook notebooks
 
 Use a dedicated virtual environment and keep dataset, model, and dependency versions
 consistent when reproducing experiments.
+=======
+# nepali-diagram-audio
+A deep learning-based system for generating relationship-aware Nepali audio descriptions of school science diagrams to support students
+>>>>>>> 33a901084d4c81ce3ecfdc129e33ac5f178aaebb
