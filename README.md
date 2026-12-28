@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # DrishtiVaani
 
 DrishtiVaani is a deep-learning project for visual and auditory educational content.
